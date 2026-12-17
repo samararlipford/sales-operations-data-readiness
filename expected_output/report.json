@@ -1,0 +1,81 @@
+{
+  "as_of": "2026-12-16",
+  "max_sync_age_days": 7,
+  "metrics": {
+    "input_rows": 15,
+    "ready_rows": 6,
+    "held_rows": 9,
+    "open_pipeline_cents": 6800000,
+    "closed_won_cents": 3200000
+  },
+  "held_evidence": [
+    {
+      "row_number": 5,
+      "source_id": "A004",
+      "reasons": [
+        "duplicate_site"
+      ]
+    },
+    {
+      "row_number": 6,
+      "source_id": "A005",
+      "reasons": [
+        "duplicate_site"
+      ]
+    },
+    {
+      "row_number": 7,
+      "source_id": "A006",
+      "reasons": [
+        "invalid_domain"
+      ]
+    },
+    {
+      "row_number": 8,
+      "source_id": "A007",
+      "reasons": [
+        "stale_sync"
+      ]
+    },
+    {
+      "row_number": 9,
+      "source_id": "A008",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "row_number": 10,
+      "source_id": "A009",
+      "reasons": [
+        "invalid_stage"
+      ]
+    },
+    {
+      "row_number": 11,
+      "source_id": "A010",
+      "reasons": [
+        "invalid_amount"
+      ]
+    },
+    {
+      "row_number": 15,
+      "source_id": "A014",
+      "reasons": [
+        "future_sync"
+      ]
+    },
+    {
+      "row_number": 16,
+      "source_id": "A015",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    }
+  ],
+  "agent_guard": {
+    "valid_mock_accepted": true,
+    "altered_amount_rejected": true,
+    "release_state": "HUMAN_REVIEW_REQUIRED"
+  }
+}

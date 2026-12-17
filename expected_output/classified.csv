@@ -1,0 +1,16 @@
+row_number,source_id,account_name,normalized_site,region,current_owner,proposed_owner,stage,amount_cents,last_sync,status,reasons
+2,A001,Cedar Grove Care,cedar.test / raleigh,east,E-01,E-01,Qualified,2400000,2026-12-15,READY_FOR_REVIEW,
+3,A002,Maple Ridge Living,maple.test / durham,east,E-01,E-01,Proposal,1800000,2026-12-16,READY_FOR_REVIEW,
+4,A003,Northshore Care,northshore.test / portland,west,W-01,W-01,Closed Won,3200000,2026-12-14,READY_FOR_REVIEW,
+5,A004,Pine Horizon Recovery,pine.test / charlotte,east,E-01,E-01,Qualified,1200000,2026-12-15,HOLD,duplicate_site
+6,A005,PINE HORIZON,pine.test / charlotte,east,E-01,E-01,Discovery,1200000,2026-12-15,HOLD,duplicate_site
+7,A006,Valley Haven,,west,W-01,W-01,Proposal,1400000,2026-12-15,HOLD,invalid_domain
+8,A007,Oak Meadow Health,oak.test / omaha,central,C-01,C-01,Proposal,2200000,2026-12-01,HOLD,stale_sync
+9,A008,Riverbend Rehab,river.test / tulsa,central,E-01,C-01,Discovery,800000,2026-12-15,HOLD,owner_mismatch
+10,A009,Summit Care,summit.test / seattle,west,W-01,W-01,Negotiation?,1600000,2026-12-15,HOLD,invalid_stage
+11,A010,Birch Haven,birch.test / richmond,east,E-01,E-01,Proposal,,2026-12-14,HOLD,invalid_amount
+12,A011,Clearview Care,clear.test / des moines,central,C-01,C-01,Discovery,1000000,2026-12-13,READY_FOR_REVIEW,
+13,A012,Lumen Care,lumen.test / denver,west,W-01,W-01,Closed Lost,0,2026-12-16,READY_FOR_REVIEW,
+14,A013,Cedar Grove Care - Durham,cedar.test / durham,east,E-01,E-01,Discovery,1600000,2026-12-15,READY_FOR_REVIEW,
+15,A014,Willow Bay Care,willow.test / boise,west,W-01,W-01,Proposal,1250000,2026-12-18,HOLD,future_sync
+16,A015,Aspen Ridge Health,aspen.test / chicago,central,,C-01,Qualified,900000,2026-12-15,HOLD,owner_mismatch

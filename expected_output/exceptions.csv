@@ -1,0 +1,10 @@
+row_number,source_id,reason,review_owner,next_action,decision
+5,A004,duplicate_site,CRM data steward,Compare IDs; confirm same facility before merge,HOLD_FOR_APPROVAL
+6,A005,duplicate_site,CRM data steward,Compare IDs; confirm same facility before merge,HOLD_FOR_APPROVAL
+7,A006,invalid_domain,Data steward,Verify company website domain,HOLD_FOR_APPROVAL
+8,A007,stale_sync,Data engineering,Reconcile last successful sync,HOLD_FOR_APPROVAL
+9,A008,owner_mismatch,Sales operations,Confirm intended owner; obtain approval,HOLD_FOR_APPROVAL
+10,A009,invalid_stage,Sales manager,Confirm approved opportunity stage,HOLD_FOR_APPROVAL
+11,A010,invalid_amount,Finance / sales operations,Verify amount at source,HOLD_FOR_APPROVAL
+15,A014,future_sync,Data engineering,Investigate clock/source timestamp,HOLD_FOR_APPROVAL
+16,A015,owner_mismatch,Sales operations,Confirm intended owner; obtain approval,HOLD_FOR_APPROVAL
