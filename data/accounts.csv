@@ -1,0 +1,16 @@
+source_id,account_name,domain,site,region,owner,stage,amount_usd,last_sync
+A001,Cedar Grove Care,cedar.test,Raleigh,east,E-01,Qualified,24000,2026-12-15
+A002,Maple Ridge Living,maple.test,Durham,east,E-01,Proposal,18000,2026-12-16
+A003,Northshore Care,northshore.test,Portland,west,W-01,Closed Won,32000,2026-12-14
+A004,Pine Horizon Recovery,pine.test,Charlotte,east,E-01,Qualified,12000,2026-12-15
+A005,PINE HORIZON, PINE.TEST , charlotte ,east,E-01,Discovery,12000,2026-12-15
+A006,Valley Haven,,Phoenix,west,W-01,Proposal,14000,2026-12-15
+A007,Oak Meadow Health,oak.test,Omaha,central,C-01,Proposal,22000,2026-12-01
+A008,Riverbend Rehab,river.test,Tulsa,central,E-01,Discovery,8000,2026-12-15
+A009,Summit Care,summit.test,Seattle,west,W-01,Negotiation?,16000,2026-12-15
+A010,Birch Haven,birch.test,Richmond,east,E-01,Proposal,-5000,2026-12-14
+A011,Clearview Care,clear.test,Des Moines,central,C-01,Discovery,10000,2026-12-13
+A012,Lumen Care,lumen.test,Denver,west,W-01,Closed Lost,0,2026-12-16
+A013,Cedar Grove Care - Durham,cedar.test,Durham,east,E-01,Discovery,16000,2026-12-15
+A014,Willow Bay Care,willow.test,Boise,west,W-01,Proposal,12500,2026-12-18
+A015,Aspen Ridge Health,aspen.test,Chicago,central,,Qualified,9000,2026-12-15
