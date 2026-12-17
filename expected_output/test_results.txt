@@ -1,0 +1,27 @@
+test_amount_rejects_nan_and_fractional_cent (test_sales_ops.SalesOpsTests.test_amount_rejects_nan_and_fractional_cent) ... ok
+test_deterministic_rerun_and_source_unchanged (test_sales_ops.SalesOpsTests.test_deterministic_rerun_and_source_unchanged) ... ok
+test_duplicate_normalization (test_sales_ops.SalesOpsTests.test_duplicate_normalization) ... ok
+test_duplicate_source_id (test_sales_ops.SalesOpsTests.test_duplicate_source_id) ... ok
+test_empty_snapshot (test_sales_ops.SalesOpsTests.test_empty_snapshot) ... ok
+test_extra_action_rejected (test_sales_ops.SalesOpsTests.test_extra_action_rejected) ... ok
+test_float_or_bool_rejected (test_sales_ops.SalesOpsTests.test_float_or_bool_rejected) ... ok
+test_future_sync (test_sales_ops.SalesOpsTests.test_future_sync) ... ok
+test_hallucinated_metric_rejected (test_sales_ops.SalesOpsTests.test_hallucinated_metric_rejected) ... ok
+test_independent_sql_reconciliation (test_sales_ops.SalesOpsTests.test_independent_sql_reconciliation) ... ok
+test_malformed_header (test_sales_ops.SalesOpsTests.test_malformed_header) ... ok
+test_missing_domain (test_sales_ops.SalesOpsTests.test_missing_domain) ... ok
+test_missing_owner (test_sales_ops.SalesOpsTests.test_missing_owner) ... ok
+test_missing_source_rejected (test_sales_ops.SalesOpsTests.test_missing_source_rejected) ... ok
+test_mock_agent_accepted (test_sales_ops.SalesOpsTests.test_mock_agent_accepted) ... ok
+test_negative_amount (test_sales_ops.SalesOpsTests.test_negative_amount) ... ok
+test_owner_mismatch (test_sales_ops.SalesOpsTests.test_owner_mismatch) ... ok
+test_same_parent_distinct_facilities (test_sales_ops.SalesOpsTests.test_same_parent_distinct_facilities) ... ok
+test_stale_sync (test_sales_ops.SalesOpsTests.test_stale_sync) ... ok
+test_threshold_live_change (test_sales_ops.SalesOpsTests.test_threshold_live_change) ... ok
+test_unknown_stage (test_sales_ops.SalesOpsTests.test_unknown_stage) ... ok
+test_valid_account (test_sales_ops.SalesOpsTests.test_valid_account) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.018s
+
+OK
